@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .black{
+        background-color: #000;
+    }
+</style>
+<body>
+    <div class="parent"></div>
+</body>
+<script>
+    const parent= document.querySelector('.parent');
+    const ul = document.createElement('ul');
+    const color= ["red","green","yellow","orange","blue"];
+    for(let i=0; i<5; i++){
+        const li = document.createElement('li');
+        li.innerHTML=`This is the ${i+1}st li`;
+        li.style.color=color[i];
+        ul.appendChild(li)
+    }
+    ul.setAttribute('class','black')
+    parent.appendChild(ul)
+</script>
+</html>

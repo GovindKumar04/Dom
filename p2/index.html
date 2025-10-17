@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom play</title>
+</head>
+<body>
+    <div >
+        <h1>Days in Week</h1>
+        <div class="parent">
+            <div class="day">Monkday</div>
+            <div class="day">Tuesday</div>
+            <div class="day">Wenesday</div>
+            <div class="day">Thursday</div>
+            <div class="day">Friday</div>
+            <div class="day">Saturday</div>
+            <div class="day">Sunday</div>
+        </div>
+    </div>
+</body>
+<script>
+    
+    const parentDiv = document.querySelector('.parent');
+    console.log(parentDiv);
+    
+    parentDiv.style.backgroundColor = 'green'
+    parentDiv.style.color = '#fff'
+    const paerent_of_parent = parentDiv.parentElement
+    console.log(paerent_of_parent)
+    for(let ele of parentDiv.children){
+        console.log(ele.innerText)   
+    }
+    console.log(parentDiv.childNodes);
+    
+</script>
+</html>
