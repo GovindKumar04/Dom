@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Images</title>
+    <style>
+      li {
+        display: inline;
+      }
+      img {
+        width: 450px;
+        height: 600px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <li class="images">
+        <img
+          src="https://i.pinimg.com/736x/91/85/fe/9185fe37c3dd0983bfff8ff395749b3c.jpg"
+          alt=""
+        />
+      </li>
+      <li class="images">
+        <img
+          src="https://i.pinimg.com/1200x/e7/eb/bd/e7ebbd4df364858901b1690ec89f3d6c.jpg"
+          alt=""
+        />
+      </li>
+      <li class="images">
+        <img
+          src="https://i.pinimg.com/736x/22/96/91/22969126d5e0aef532dc5e4df36a1f3d.jpg"
+          alt=""
+        />
+      </li>
+      <li class="images">
+        <img
+          src="https://i.pinimg.com/736x/1f/63/7e/1f637ed40710da202bed91cf0ee7c842.jpg"
+          alt=""
+        />
+      </li>
+      <li class="images"><img src="https://i.pinimg.com/736x/4e/a2/ef/4ea2ef7dfcb32d824d515269173e21e2.jpg" alt="" /></li>
+      <li class="images"><img src="https://i.pinimg.com/1200x/2e/17/84/2e17841fb9b85ae6b9eb0bcbf25eaf05.jpg" alt="" /></li>
+    </div>
+  </body>
+  <script>
+    const images = document.querySelectorAll(".images");
+
+    images.forEach((li) => {
+      li.addEventListener("click", (e) => {
+        e.target.remove();
+      });
+    });
+  </script>
+</html>

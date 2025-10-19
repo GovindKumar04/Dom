@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>
+      Press start to chnage the color of background eversecond and stop to stop
+      it
+    </h1>
+    <button id="btn1">Start</button>
+    <button id="btn2">stop</button>
+  </body>
+  <script>
+    const colors = [
+      "red",
+      "yellow",
+      "green",
+      "orange",
+      "blue",
+      "#fff",
+      "#11ffee",
+      "pink",
+    ];
+    const start = document.querySelector("#btn1");
+    const stop = document.querySelector("#btn2");
+    let intervalId = null;
+
+    const intv = async function () {
+      console.log("started", intervalId);
+      if (intervalId) return intervalId;
+      intervalId = setInterval(() => {
+        let color = colors[Math.floor(Math.random() * colors.length)];
+        document.querySelector("body").style.backgroundColor = color;
+      }, 1000);
+    };
+
+    start.addEventListener("click", intv);
+    stop.addEventListener("click", () => {
+      clearInterval(intervalId);
+      console.log("stopped");
+      intervalId = null;
+    });
+  </script>
+</html>
